@@ -5,6 +5,7 @@
 - **添加真空泵和加热器的配方监听器** / Added recipe listeners for vacuum pump and heater  
 - **植物魔法配方构建器 (#1)** / Botanical magic recipe builder (#1)  
 - **机器机制进度条 (#4)** / Machine mechanism progress bar (#4)  
+- **新增魔力模拟室** / Added mana simulation chamber
 
 ### Fixed
 - **修复锅炉不切换水煤气配方** / Fixed boiler not switching to water-gas recipe  
