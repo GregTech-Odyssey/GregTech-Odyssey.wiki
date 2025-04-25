@@ -25,4 +25,4 @@
 
 
 ### Updated
-- **提升到0.0.7** / Upgraded to version 0
+- **提升到0.0.7** / Upgraded to version 0.0.7
