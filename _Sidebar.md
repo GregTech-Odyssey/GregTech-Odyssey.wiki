@@ -1,3 +1,3 @@
-- [CN首页](首页)
-- [ENHOME](Home)
+- [主页](主页)
+- [HOME](Home)
 - [日志/changeLog](ChangeLog)
