@@ -20,6 +20,8 @@
 - **调整部分配方** / Adjusted some recipes  
 - **抽屉管理器配方修改 (#2)** / Modified drawer manager recipes (#2)  
 - **结构和配方** / Structure and recipe adjustments  
+- **大型钢结构能存的蒸汽调整为之前的十倍** / Adjusted large steel structure to store ten times the previous amount of steam
+
 
 ### Updated
 - **提升到0.0.7** / Upgraded to version 0
