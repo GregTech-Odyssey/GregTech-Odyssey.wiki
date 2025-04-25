@@ -1,4 +1,3 @@
-- [首页](Home)
-- [安装指南](Installation)
-- [使用说明](Usage)
-- [常见问题](FAQ)
+- [CN首页](首页)
+- [ENHOME](Home)
+- [日志/changeLog](ChangeLog)
