@@ -23,6 +23,7 @@
 **核心优势 / Core Advantages:**
 1. 处理周期优化 / Processing Cycle Optimization
    - 从16个周期减少到1个周期 / Reduced from 16 to 1 cycle
+   - 后期可加速20倍 / 20x speedup in later stages
 2. 成本效益 / Cost Efficiency
    - 最小化配方检查和物品转移等开销 / Minimized overhead costs (recipe checks, item transfers)
 3. 服务器性能 / Server Performance
@@ -46,8 +47,8 @@
   游戏中新增PCB工厂结构，计划进一步完善。  
   Added PCB factory structures to the game, with further refinements scheduled.
 - **危险物质 / Hazardous Substances**  
-  启用危险物质，并配套发布抗辐射器官和升级。  
-  Enabled hazardous substances with corresponding radiation-resistant organs and upgrades.
+  启用危险物质，计划后续发布抗辐射器官和升级。  
+  Enabled hazardous substances, with radiation-resistant organs and upgrades planned for future release.
 - **批量处理模式 / Batch Processing Mode**  
   为机器实现批量处理模式，减少处理周期和服务器负载，同时保持处理时间不变。  
   Implemented batch processing mode for machines, reducing processing cycles and server tick load while maintaining processing time.
@@ -55,8 +56,8 @@
   增强系统支持配方优先级，改进锅炉在水和气体配方之间的切换。  
   Enhanced system to support recipe priority, improving boiler recipe switching for water and gas.
 - **板条箱排序支持 / Crate Sorting Support**  
-  为GregTech板条箱新增一键排序功能。  
-  Added one-key sorting functionality for GregTech crates.
+  修复了因GTM更新而导致的GregTech板条箱失效问题。  
+  Fixed GregTech crates functionality issues caused by GTM update.
 - **进度条调整 / Progress Bar Adjustments**  
   改进进度条视觉效果和功能，避免与其他UI元素重叠。  
   Improved progress bar visuals and functionality to avoid overlap with other UI elements.
@@ -103,9 +104,9 @@
   One-key sorting for GregTech crates are fixed.
 
 ### 更改 / Changed
-- **GTM机器功耗 / GTM Machine Power Consumption**  
-  优化GTM机器功耗计算，速度提高约20倍。  
-  Optimized GTM machine power consumption calculations, now ~20x faster.
+- **性能优化 / Performance Optimization**  
+  优化了机器功耗计算系统，使处理速度提升约20倍。  
+  Optimized machine power consumption calculation system, achieving approximately 20x speed improvement.
 - **巨型结构优化 / Mega Structures Optimization**  
   提升巨型结构的性能和功能，包括PCB工厂的整合。  
   Enhanced performance and functionality of mega structures, including PCB factory integration.
