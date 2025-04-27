@@ -61,9 +61,6 @@
 - **赛博强化 / Cybernetic Enhancements**  
   将会引入GT风格的赛博强化器官，提升游戏体验。  
   Will introduce GT-style cybernetic enhancements for gameplay.
-- **太空相关内容 / Space-Related Content**  
-  扩展了火箭和太空探索相关内容。  
-  Expanded content for rockets and space exploration.
 
 ## 修复 / Fixed
 - **进度条重叠 / Progress Bar Overlap**  
@@ -75,9 +72,9 @@
 - **并发修改崩溃 / Concurrent Modification Crash**  
   修复因并发修改导致的崩溃问题。  
   Fixed crash caused by concurrent modifications.
-- **蒸汽裂解器进程 / Steam Cracker Progression**  
-  解决蒸汽裂解器在进程中的问题。  
-  Addressed issues with the Steam Cracker in progression.
+- **原始蒸馏塔进程 / Original Distillation Tower Progression**  
+  解决原始蒸馏塔在进程中的问题。  
+  Addressed issues with the Original Distillation Tower in progression.
 - **专家模式水煤气配方 / Water-Gas Recipe in Expert Mode**  
   修复专家模式下无法制作水煤气的问题。  
   Fixed inability to craft water-gas in Expert Mode.
@@ -102,11 +99,8 @@
   提升巨型结构的性能和功能，包括PCB工厂的整合。  
   Enhanced performance and functionality of mega structures, including PCB factory integration.
 - **批量处理效率 / Batch Processing Efficiency**  
-  将多个小型处理任务整合为单一大型任务，减少开销并提高化学处理性能。  
-  Consolidated multiple small processing tasks into single large tasks, reducing overhead and improving chemical processing performance.
-- **超频支持 / Overclocking Support**  
-  新增超频功能，支持在剩余电力充足时使用。  
-  Added overclocking functionality when excess power is available.
+  将多个小型处理任务整合为单一大型任务，减少开销并提高化学处理性能，支持超频。  
+  Consolidated multiple small processing tasks into single large tasks, reducing overhead and improving processing performance, with overclocking support.
 - **游戏稳定性 / Game Stability**  
   通过多种优化提升整体游戏性能和稳定性。  
   Improved overall game performance and stability with various optimizations.
