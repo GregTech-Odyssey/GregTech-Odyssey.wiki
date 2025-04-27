@@ -23,8 +23,6 @@
 4. 允许玩家一次性获得所有产品 / Allows players to obtain all products at once, eliminating the need for frequent machine checks
 5. 剩余电力时可额外超频 / Additional overclocking if power is remaining
 
-这相当于将16个小处理任务整合为1个大任务，在保持相同总处理时间的同时提高效率。
-对化学处理来说是一个重大利好，解决了1-tick问题！！！
 
 ### 新增 / Added
 - **魔力钢工具 / Magic Steel Tools**  
@@ -92,6 +90,9 @@
 - **多种错误 / Various Bugs**  
   修复多个未具体说明的错误，提升稳定性。  
   Fixed multiple unspecified bugs to improve stability.
+- **一键排序 / GregTech crates One-Key Sorting**  
+  GregTech板条箱的一键排序已被修复）。  
+  One-key sorting for GregTech crates are fixed.
 
 ### 更改 / Changed
 - **GTM机器功耗 / GTM Machine Power Consumption**  
@@ -111,9 +112,7 @@
   Improved overall game performance and stability with various optimizations.
 
 ### 已知问题 / Known Issues
-- **一键排序限制 / One-Key Sorting Limitations**  
-  GregTech板条箱的一键排序可能无法完全适应所有场景（将在未来更新中解决）。  
-  One-key sorting for GregTech crates may not fully adapt to all scenarios (to be addressed in future updates).
+
 - **发布计划 / Release Schedule**  
   多项修复和新功能计划发布，最有可能于明天发布，但可能会有延迟。  
   Multiple fixes and features planned for release, with the highest likelihood for tomorrow, though delays are possible.
