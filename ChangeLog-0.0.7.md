@@ -1,6 +1,6 @@
-## [Version 0.0.7] - 2025-04-25
+# [Version 0.0.7] - 2025-04-25
 
-### 新增 / Added
+## 新增 / Added
 - **真空泵和加热器的配方监听器** / Added recipe listeners for vacuum pump and heater  
 - **植物魔法配方构建器 (#1)** / Botanical magic recipe builder (#1)  
 - **机器机制进度条 (#4)** / Machine mechanism progress bar (#4)  
@@ -12,7 +12,7 @@
 - **魔力相关配方与机器（如 Mana Infuser、Mana Condenser）** / Added mana-related recipes and machines (e.g., Mana Infuser, Mana Condenser)  
 - **允许水桶或水桶填充的桶在混凝土配方中使用 (#34)** / Allow barrels/drums filled with water to be used in the bucket of concrete recipe (#34)  
 
-### 修复 / Fixed
+## 修复 / Fixed
 - **锅炉不切换水煤气配方** / Fixed boiler not switching to water-gas recipe  
 - **满足条件后依然不执行配方** / Fixed recipes not executing despite meeting conditions  
 - **无限进气仓加载世界时初始化错误** / Fixed infinite air intake initialization error when loading world  
@@ -31,7 +31,7 @@
 - **速度/能量升级模块对电力高炉无效 (#26)** / Fixed speed/energy upgrade modules not working on electric blast furnace (#26)  
 - **大型蒸汽输入仓问题 (#24)** / Fixed large steam input hatch issue (#24)  
 
-### 更改 / Changed
+## 更改 / Changed
 - **魔力多方块结构调整** / Adjusted mana multiblock structure  
 - **部分配方调整** / Adjusted some recipes  
 - **抽屉管理器配方修改 (#2)** / Modified drawer manager recipes (#2)  
