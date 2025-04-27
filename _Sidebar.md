@@ -1,3 +1,5 @@
 - [主页](主页)
 - [HOME](Home)
-- [日志/changeLog](ChangeLog)
+- [ChangeLog](ChangeLog)
+- [0.0.7](ChangeLog/0.0.7)
+- [0.0.8](ChangeLog/0.0.8)
