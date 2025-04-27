@@ -48,9 +48,6 @@
 - **优化游戏性能与稳定性** / Optimized game performance and stability  
 - **优化前期真空管制作流程 (#39)** / Optimized early-game vacuum tube crafting process (#39)  
 
-### Updated
-- **提升到0.0.7** / Upgraded to version 0.0.7
-
 
 ## [Version 0.0.8] - 2025-04-?
 
