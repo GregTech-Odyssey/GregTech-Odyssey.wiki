@@ -1,28 +1,36 @@
 ## [Version 0.0.8] - 2025-04-?
 
-**批量处理模式 / Batch Processing Mode:**
+**批量处理模式 / Batch Processing Mode**
 
-**批量处理前 / Before Batch Processing:**
-- 机器并行度 / Machine parallelism: 4
-- 待处理配方数 / 64 recipes to process
-- 每秒并行处理配方数 / 4 recipes processed in parallel per second
-- 需要处理周期数 / Requires 16 processing cycles (64 ÷ 4 = 16)
-- 总处理时间 / Total processing time: 16 seconds, with results output once per second (16 outputs)
+**处理前状态 / Before Processing:**
+- 机器并行度 / Machine Parallelism: 4
+- 待处理配方数量 / Pending Recipes: 64
+- 每秒并行处理量 / Parallel Processing Rate: 4 recipes/second
+- 所需处理周期 / Required Processing Cycles: 16 (64 ÷ 4 = 16)
+- 总处理时间 / Total Processing Time: 16 seconds
+- 输出频率 / Output Frequency: 1 output per second (共16次输出 / 16 outputs total)
 
-**批量处理后 / After Batch Processing:**
-- 机器并行度保持不变 / Machine parallelism remains 4
-- 系统识别64个相同配方待处理 / System recognizes 64 identical recipes to process
-- 计算批量处理比率 / Calculates batch processing ratio: 64 ÷ 4 = 16 (each parallel operation batches 16 recipes)
-- 机器执行1个处理周期 / Machine performs 1 processing cycle, with each parallel operation handling 16 recipes (4 parallel × 16 batches = 64 recipes)
-- 总处理时间保持16秒 / Total processing time remains 16 seconds (as processing time is unchanged), but only 1 output containing all 64 results
+**处理后状态 / After Processing:**
+- 机器并行度 / Machine Parallelism: 4 (保持不变 / unchanged)
+- 系统识别 / System Recognition: 64个相同配方 / 64 identical recipes
+- 批量处理比率 / Batch Processing Ratio: 16 (64 ÷ 4 = 16)
+  - 每个并行操作处理16个配方 / Each parallel operation handles 16 recipes
+- 处理周期 / Processing Cycles: 1
+  - 4个并行操作 × 16个批次 = 64个配方 / 4 parallel × 16 batches = 64 recipes
+- 总处理时间 / Total Processing Time: 16秒 / 16 seconds
+- 输出方式 / Output Method: 单次输出所有64个结果 / Single output containing all 64 results
 
-**批量处理的核心优势 / Core Advantages of Batch Processing:**
-1. 减少处理周期数 / Reduces processing cycles (from 16 to 1)
-2. 最小化开销成本 / Minimizes overhead costs (e.g., recipe checks, item transfers)
-3. 显著降低服务器tick负载 / Significantly lowers server tick load
-4. 允许玩家一次性获得所有产品 / Allows players to obtain all products at once, eliminating the need for frequent machine checks
-5. 剩余电力时可额外超频 / Additional overclocking if power is remaining
-
+**核心优势 / Core Advantages:**
+1. 处理周期优化 / Processing Cycle Optimization
+   - 从16个周期减少到1个周期 / Reduced from 16 to 1 cycle
+2. 成本效益 / Cost Efficiency
+   - 最小化配方检查和物品转移等开销 / Minimized overhead costs (recipe checks, item transfers)
+3. 服务器性能 / Server Performance
+   - 显著降低服务器tick负载 / Significantly reduced server tick load
+4. 用户体验 / User Experience
+   - 一次性获得所有产品，无需频繁检查机器 / One-time product collection, eliminating frequent machine checks
+5. 超频潜力 / Overclocking Potential
+   - 在剩余电力充足时可进行额外超频 / Additional overclocking capability when excess power is available
 
 ### 新增 / Added
 - **魔力钢工具 / Magic Steel Tools**  
