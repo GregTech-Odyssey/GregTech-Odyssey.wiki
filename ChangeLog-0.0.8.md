@@ -47,23 +47,20 @@
   游戏中新增PCB工厂结构，计划进一步完善。  
   Added PCB factory structures to the game, with further refinements scheduled.
 - **危险物质 / Hazardous Substances**  
-  启用危险物质，计划后续发布抗辐射器官和升级。  
-  Enabled hazardous substances, with radiation-resistant organs and upgrades planned for future release.
+  启用危险物质，计划后续发布抗辐射器官和升级，敬请期待。  
+  Enabled hazardous substances, with radiation-resistant organs and upgrades planned for future Release.
 - **批量处理模式 / Batch Processing Mode**  
   为机器实现批量处理模式，减少处理周期和服务器负载，同时保持处理时间不变。  
   Implemented batch processing mode for machines, reducing processing cycles and server tick load while maintaining processing time.
 - **配方优先级功能 / Recipe Priority Function**  
   增强系统支持配方优先级，改进锅炉在水和气体配方之间的切换。  
   Enhanced system to support recipe priority, improving boiler recipe switching for water and gas.
-- **板条箱排序支持 / Crate Sorting Support**  
-  修复了因GTM更新而导致的GregTech板条箱失效问题。  
-  Fixed GregTech crates functionality issues caused by GTM update.
 - **进度条调整 / Progress Bar Adjustments**  
   改进进度条视觉效果和功能，避免与其他UI元素重叠。  
   Improved progress bar visuals and functionality to avoid overlap with other UI elements.
 - **赛博强化 / Cybernetic Enhancements**  
-  引入GT风格的赛博强化器官，提升游戏体验。  
-  Introduced Organ, GT-style cybernetic enhancements for gameplay.
+  将会引入GT风格的赛博强化器官，提升游戏体验。  
+  Will introduce GT-style cybernetic enhancements for gameplay.
 - **太空相关内容 / Space-Related Content**  
   扩展了火箭和太空探索相关内容。  
   Expanded content for rockets and space exploration.
@@ -72,9 +69,6 @@
 - **进度条重叠 / Progress Bar Overlap**  
   修复进度条与信息显示的重叠问题。  
   Resolved overlap between progress bar and information display.
-- **板条箱排序 / Crate Sorting**  
-  修复因GTM更新导致的板条箱排序问题，已为下次发布重做。  
-  Fixed broken crate sorting caused by GTM update, reworked for next release.
 - **技能系统事件顺序 / Skill System Event Order**  
   修复技能系统的事件处理顺序问题。  
   Corrected event processing order issues in the skill system.
@@ -90,9 +84,6 @@
 - **组装机真空需求 / Assembler Vacuum Requirement**  
   解决组装机在输入材料前需要真空环境的问题。  
   Resolved assembler requiring vacuum environment before material input.
-- **库存排序按钮 / Inventory Sort Button**  
-  恢复GregTech板条箱上缺失的"库存排序"按钮。  
-  Restored missing "inventory sort" button on GregTech crates.
 - **热铁锭合成 / Hot Iron Ingot Synthesis**  
   明确热铁锭的合成步骤（工艺步骤1/2），警告玩家需要多次合成。  
   Clarified synthesis step for Hot Iron Ingot (Craft step 1/2), warning players of multiple synthesis requirements.
@@ -100,8 +91,8 @@
   修复多个未具体说明的错误，提升稳定性。  
   Fixed multiple unspecified bugs to improve stability.
 - **一键排序 / GregTech crates One-Key Sorting**  
-  GregTech板条箱的一键排序已被修复）。  
-  One-key sorting for GregTech crates are fixed.
+  为 GregTech 板条箱添加额外的一键排序功能。  
+  Added additional one-key sorting functionality for GregTech crates.
 
 ### 更改 / Changed
 - **性能优化 / Performance Optimization**  
