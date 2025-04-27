@@ -1,8 +1,8 @@
-## [Version 0.0.8] - 2025-04-?
+# [Version 0.0.8] - 2025-04-?
 
-**批量处理模式 / Batch Processing Mode**
+## 批量处理模式 / Batch Processing Mode
 
-**处理前状态 / Before Processing:**
+### **处理前状态 / Before Processing:**
 - 机器并行度 / Machine Parallelism: 4
 - 待处理配方数量 / Pending Recipes: 64
 - 每秒并行处理量 / Parallel Processing Rate: 4 recipes/second
@@ -10,7 +10,7 @@
 - 总处理时间 / Total Processing Time: 16 seconds
 - 输出频率 / Output Frequency: 1 output per second (共16次输出 / 16 outputs total)
 
-**处理后状态 / After Processing:**
+### **处理后状态 / After Processing:**
 - 机器并行度 / Machine Parallelism: 4 (保持不变 / unchanged)
 - 系统识别 / System Recognition: 64个相同配方 / 64 identical recipes
 - 批量处理比率 / Batch Processing Ratio: 16 (64 ÷ 4 = 16)
@@ -20,7 +20,7 @@
 - 总处理时间 / Total Processing Time: 16秒 / 16 seconds
 - 输出方式 / Output Method: 单次输出所有64个结果 / Single output containing all 64 results
 
-**核心优势 / Core Advantages:**
+### **核心优势 / Core Advantages:**
 1. 处理周期优化 / Processing Cycle Optimization
    - 从16个周期减少到1个周期 / Reduced from 16 to 1 cycle
    - 后期可加速20倍 / 20x speedup in later stages
@@ -33,7 +33,7 @@
 5. 超频潜力 / Overclocking Potential
    - 在剩余电力充足时可进行额外超频 / Additional overclocking capability when excess power is available
 
-### 新增 / Added
+## 新增 / Added
 - **魔力钢工具 / Magic Steel Tools**  
   新增魔力钢工具，包括活石研钵和活木软锤。  
   Added Magic Steel tools, including Livingstone Mortar and Livingwood Soft Hammer.
@@ -65,7 +65,7 @@
   扩展了火箭和太空探索相关内容。  
   Expanded content for rockets and space exploration.
 
-### 修复 / Fixed
+## 修复 / Fixed
 - **进度条重叠 / Progress Bar Overlap**  
   修复进度条与信息显示的重叠问题。  
   Resolved overlap between progress bar and information display.
@@ -94,7 +94,7 @@
   为 GregTech 板条箱添加额外的一键排序功能。  
   Added additional one-key sorting functionality for GregTech crates.
 
-### 更改 / Changed
+## 更改 / Changed
 - **性能优化 / Performance Optimization**  
   优化了机器功耗计算系统，使处理速度提升约20倍。  
   Optimized machine power consumption calculation system, achieving approximately 20x speed improvement.
@@ -111,7 +111,7 @@
   通过多种优化提升整体游戏性能和稳定性。  
   Improved overall game performance and stability with various optimizations.
 
-### 已知问题 / Known Issues
+## 已知问题 / Known Issues
 
 - **发布计划 / Release Schedule**  
   多项修复和新功能计划发布，最有可能于明天发布，但可能会有延迟。  
