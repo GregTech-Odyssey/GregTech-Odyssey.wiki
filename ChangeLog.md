@@ -75,7 +75,7 @@
 2. Minimizes overhead costs (e.g., recipe checks, item transfers)
 3. Significantly lowers server tick load
 4. Allows players to obtain all products at once, eliminating the need for frequent machine checks
+5.Additional overclocking if power is remaining
 
 This is akin to consolidating 16 small processing tasks into 1 large task, improving efficiency while maintaining the same total processing time.
-
 A major boon for chemical processing, addressing the 1-tick issue！！！
