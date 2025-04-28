@@ -1,4 +1,4 @@
-# [Version 0.0.8] - 2025-04-?
+# [Version 0.0.8] - 2025-04-28
 
 ## 批量处理模式 / Batch Processing Mode
 
@@ -75,12 +75,18 @@
 - **原始蒸馏塔进程 / Original Distillation Tower Progression**  
   解决原始蒸馏塔在进程中的问题。  
   Addressed issues with the Original Distillation Tower in progression.
+- **蒸汽裂化机输入仓 / Steam Cracker Input Hatch**  
+  优化了蒸汽裂化机的输入仓要求，移除了强制安装物品输入仓的限制。  
+  Optimized Steam Cracker input hatch requirements, removed mandatory item input hatch restriction.
+- **蒸馏塔配方检测 / Distillation Tower Recipe Detection**  
+  修复了蒸馏塔不检测配方的问题。  
+  Fixed issue with Distillation Tower not detecting recipes.
 - **专家模式水煤气配方 / Water-Gas Recipe in Expert Mode**  
-  修复专家模式下无法制作水煤气的问题。  
+  修复了专家模式下无法制作水煤气的问题。  
   Fixed inability to craft water-gas in Expert Mode.
 - **组装机真空需求 / Assembler Vacuum Requirement**  
-  解决组装机在输入材料前需要真空环境的问题。  
-  Resolved assembler requiring vacuum environment before material input.
+  解决组装机有足够材料，在拥有真空环境后无法及时启动配方的问题。  
+  Resolved assembler not starting recipes despite having enough materials and a vacuum environment.
 - **热铁锭合成 / Hot Iron Ingot Synthesis**  
   明确热铁锭的合成步骤（工艺步骤1/2），警告玩家需要多次合成。  
   Clarified synthesis step for Hot Iron Ingot (Craft step 1/2), warning players of multiple synthesis requirements.
@@ -104,9 +110,6 @@
 - **游戏稳定性 / Game Stability**  
   通过多种优化提升整体游戏性能和稳定性。  
   Improved overall game performance and stability with various optimizations.
-
-## 已知问题 / Known Issues
-
-- **发布计划 / Release Schedule**  
-  多项修复和新功能计划发布，最有可能于明天发布，但可能会有延迟。  
-  Multiple fixes and features planned for release, with the highest likelihood for tomorrow, though delays are possible.
+- **加热器自动化 / Heater Automation**  
+  优化了加热器的自动化控制机制，允许通过方块放置来控制温度，便于实现简单的自动化系统。  
+  Optimized heater automation control mechanism, allowing temperature control through block placement for simple automation systems.
