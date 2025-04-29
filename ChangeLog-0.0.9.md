@@ -5,11 +5,8 @@
   添加魔法书连锁支持，增强魔法系统功能。  
   Added magic book chain support, enhancing the magic system functionality.
 - **超级缸流体交互 / Super Tank Fluid Interaction**  
-  添加超级缸流体交互支持，增强流体存储和管理能力。  
+  添加超级缸流体交互支持，增强流体存储和管理能力，他现在不仅仅是一个存储机器，还是一个存储容器，甚至可以放在工作台上合成。  
   Added fluid interaction support for super tanks, enhancing fluid storage and management capabilities.
-- **调整了怪物配置，降低了生存难度 / Adjusted monster configuration, reducing survival difficulty**  
-  调整了怪物配置，降低了生存难度。  
-  Adjusted monster configuration, reducing survival difficulty.
 
 ## 修复 / Fixed
 - **配方冲突 / Recipe Conflicts**  
@@ -28,7 +25,7 @@
   修复不正确的次级输出几率显示问题。  
   Fixed incorrect secondary output chance display.
 - **传送带与矿车车轮配方冲突 / Conveyor and Mine Cart Wheel Recipe Conflict**  
-  解决LV传送带与钢矿车车轮串配方问题。  
+  解决LV传送带与钢矿车车轮配方冲突问题。  
   Resolved recipe conflict between LV conveyor and steel mine cart wheels.
 
 ## 更改 / Changed
@@ -38,6 +35,9 @@
 - **多方块结构调整 / Multiblock Structure Adjustment**  
   调整多方块结构，将部分多方块结构能源仓限制从2改成8，提升整体生产力和效率。  
   Adjusted multiblock structures, increasing the energy storage limit of some multiblock structures from 2 to 8, improving overall productivity and efficiency.
+- **调整了怪物配置，降低了生存难度 / Adjusted monster configuration, reducing survival difficulty**  
+  调整了怪物配置，降低了生存难度。  
+  Adjusted monster configuration, reducing survival difficulty.
 
 ## 备注，修补上次更新记录缺失 / Note, Fix missing last update record
 - **魔法内容增强 / Magic Content Enhancement**  
