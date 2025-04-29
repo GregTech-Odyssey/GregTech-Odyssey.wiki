@@ -2,3 +2,4 @@
 - [发布日志 / ChangeLog](ChangeLog)
   - [0.0.7](ChangeLog-0.0.7)
   - [0.0.8](ChangeLog-0.0.8)
+  - [0.0.9](ChangeLog-0.0.9)
