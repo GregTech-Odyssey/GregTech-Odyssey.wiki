@@ -1,7 +1,7 @@
 # [Version 0.0.8] - 2025-04-28
 
 ## 批量处理模式 / Batch Processing Mode
-
+应用并行->计算系数=内容物最大并行/机器并行仓->配方的输入输出，时间x系数->应用超频
 ### **处理前状态 / Before Processing:**
 - 机器并行度 / Machine Parallelism: 4
 - 待处理配方数量 / Pending Recipes: 64
