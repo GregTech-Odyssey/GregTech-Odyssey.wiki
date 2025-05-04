@@ -1,6 +1,6 @@
 
-## [Version 0.0.10] - 2025-05-01
-[ChangeLog](https://github.com/GregTech-Odyssey/GregTech-Odyssey/wiki/ChangeLog-0.0.10)
+## [Version 0.1.0] - 2025-05-04
+[ChangeLog](https://github.com/GregTech-Odyssey/GregTech-Odyssey/wiki/ChangeLog-0.1.0)
 
 ## [Version 0.0.9] - 2025-04-29
 [ChangeLog](https://github.com/GregTech-Odyssey/GregTech-Odyssey/wiki/ChangeLog-0.0.9)
