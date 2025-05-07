@@ -23,6 +23,7 @@
 ### 无以伦比的机器效率，批处理，超过INT的并行
 1个并行，批处理关闭：
 ![image](https://github.com/user-attachments/assets/f48f4d49-8509-4928-b4f6-f4be48be4e5b)
+
 1个并行，批处理开启：
 ![image](https://github.com/user-attachments/assets/3c283662-d691-40ae-9638-ba2978ad09b8)
 
