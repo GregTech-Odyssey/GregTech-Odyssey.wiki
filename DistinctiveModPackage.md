@@ -26,10 +26,10 @@ We’ve boldly overhauled the game’s numerical system, with all values shatter
 ***
 
 ### Insane Machine Efficiency, Batch Processing + High Parallelism for the Ultimate Experience
-**1 Parallel, Batch Processing Off:**
+**1 Parallel, Batch Processing Off:(Can only overclock to 1 tick)**
 ![image](https://github.com/user-attachments/assets/f48f4d49-8509-4928-b4f6-f4be48be4e5b)
 
-**1 Parallel, Batch Processing On:**
+**1 Parallel, Batch Processing On:(Overclocking to much less than 1 tick, and then fully releasing power through efficiency compensation and extended time)**
 ![image](https://github.com/user-attachments/assets/3c283662-d691-40ae-9638-ba2978ad09b8)
 
 With batch processing enabled, machine efficiency skyrockets like a rocket! At the same parallel count, batch processing can double processing speeds, making you wonder if it’s even the same machine. Whether handling complex recipes or mass-producing resources, batch processing supercharges your production line. For players chasing peak efficiency, this game-changing feature is a must-try—experience the thrill of explosive productivity now!
