@@ -1,6 +1,6 @@
 - [主页 / HOME](HOME)
 - [中文 介绍](有什么不同？)
-- [EN - Introduction](What's different?)
+- [EN - Introduction](DistinctiveModPackage)
 - [发布日志 / ChangeLog](ChangeLog)
   - [0.0.7](ChangeLog-0.0.7)
   - [0.0.8](ChangeLog-0.0.8)
