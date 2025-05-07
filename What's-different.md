@@ -1,6 +1,6 @@
-[TOP]
 # 性能与优化
 ### 无以伦比，断档式的AE性能
+![image](https://github.com/user-attachments/assets/c31c543f-b58c-40ea-9e9a-4b71bd4d71f2)
 ### 无以伦比，的GT机器性能
 ### 无以伦比的大数值，全部超越INT
 ### 无以伦比的机器效率，批处理，超过INT的并行
