@@ -65,10 +65,6 @@
   添加了Shift点击时将编码模式自动输出到玩家物品栏的功能。  
   Added functionality to auto-output encoded patterns into player inventory when shift clicking.
 
-- **游戏加载速度优化 / Game Loading Speed Enhancement**  
-  大幅提升了游戏启动和进入速度，减少了玩家等待时间。  
-  Significantly improved game startup and loading speed, reducing player wait time.
-
 - **机器并行处理能力提升 / Machine Parallel Processing Capacity Upgrade**  
   将机器并行数量最大支持数从INT提升至LONG级别，支持更大规模的并行处理。  
   Increased maximum machine parallel processing capacity from INT to LONG level, supporting larger-scale parallel operations.
