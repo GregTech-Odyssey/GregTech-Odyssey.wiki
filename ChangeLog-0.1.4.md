@@ -12,10 +12,6 @@
 > **Depleted veins can now be marked on the map.**
 
 ## 修复 / Fixed
-- **粗钯粉处理过程碳元素损失 / Carbon Loss in Raw Palladium Powder Processing**  
-  修复了粗钯粉处理过程中碳元素损失的问题。  
-  Fixed carbon element loss during raw palladium processing.
-
 - **符文祭坛制作问题 / Runic Altar Crafting Issue**  
   修复了材料、魔源充足情况下无法制作符文祭坛的bug。  
   Fixed a bug preventing crafting at the Runic Altar despite sufficient materials and mana.
