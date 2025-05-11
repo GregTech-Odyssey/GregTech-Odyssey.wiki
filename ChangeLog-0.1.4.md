@@ -22,8 +22,8 @@
   Fixed multiblock crashes related to the Steam Piston Hammer.
 
 - **矿石破碎配方产量异常 / Ore Crushing Recipe Output Anomaly**  
-  修复了矿石破碎配方产量与锻造配方产量相同的问题，恢复为正确的两倍产量。  
-  Fixed ore crushing recipes producing the same output as forging recipes instead of the correct double output.
+  修复了矿石破碎配方产量与锻造配方产量相同的问题，锻造恢复为正确的一倍产量。  
+  Fixed ore crushing recipes producing the same output as forging recipes instead of the correct one output.
 
 - **小方块机器批处理失效 / Small Block Machine Batch Processing Failure**  
   修复了小方块机器批处理失效的问题。  
