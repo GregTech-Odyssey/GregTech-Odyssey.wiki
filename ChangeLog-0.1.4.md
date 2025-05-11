@@ -84,10 +84,6 @@
   改进了模式供应器的使用体验，提供更便捷的操作方式。  
   Improved Pattern Provider quality of life with more convenient operation methods.
 
-- **钇钡铜氧化物锭流程优化 / YBCO Ingot Production Process Optimization**  
-  优化了IV时期钇钡铜氧化物锭的生产流程，使其更加合理。  
-  Optimized the YBCO ingot production process in the IV tier for better workflow.
-
 ## 新增 / Added
 - **矿脉枯竭标记功能 / Vein Depletion Marking Feature**  
   添加了将矿脉标记为枯竭的功能，便于玩家管理已开采的矿脉。  
