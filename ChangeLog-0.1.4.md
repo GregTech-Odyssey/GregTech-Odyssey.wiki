@@ -1,5 +1,16 @@
 # [Version 0.1.4] - 2025.5.11
 
+> **⚠️ 重要提示 / Important Notice:**
+> 
+> **蒸汽机器现在需要排气仓。**  
+> **Steam machines now require exhaust hatches.**
+> 
+> **活塞锤的产量是矿石破碎机产量的一半，且没有副产物。**  
+> **Piston hammer outputs half the amount of ore crusher and has no byproducts.**
+> 
+> **矿脉如果枯竭了，现在可以在地图上标记枯竭。**  
+> **Depleted veins can now be marked on the map.**
+
 ## 修复 / Fixed
 - **粗钯粉处理过程碳元素损失 / Carbon Loss in Raw Palladium Powder Processing**  
   修复了粗钯粉处理过程中碳元素损失的问题。  
@@ -12,14 +23,6 @@
 - **符文祭坛制作问题 / Runic Altar Crafting Issue**  
   修复了材料、魔源充足情况下无法制作符文祭坛的bug。  
   Fixed a bug preventing crafting at the Runic Altar despite sufficient materials and mana.
-
-- **蒸汽机器EMI显示问题 / Steam Machine EMI Display Issues**  
-  修复了蒸汽熔炼炉、蒸汽锻造锤在EMI多方块页面显示不完整或缺失的问题。  
-  Fixed incomplete or missing EMI multiblock page displays for Steam Smeltery and Steam Forge Hammer.
-
-- **蒸汽活塞锤崩溃 / Steam Piston Hammer Crash**  
-  修复了蒸汽活塞锤导致的多方块崩溃问题。  
-  Fixed multiblock crashes related to the Steam Piston Hammer.
 
 - **矿石破碎配方产量异常 / Ore Crushing Recipe Output Anomaly**  
   修复了矿石破碎配方产量与锻造配方产量相同的问题，锻造恢复为正确的一倍产量。  
@@ -40,6 +43,14 @@
 - **ME输出接口崩溃 / ME Export Bus Crash**  
   修复了使用ME输出接口导致的游戏崩溃问题。  
   Fixed game crashes caused by using ME Export Bus.
+
+- **更新GTM / GTM Updated**  
+  更新了GTM，如果有任何问题请不吝啬提出issue。  
+  Updated GTM. Please feel free to report any issues.
+
+- **配方系统重构 / Recipe System Rewrite**  
+  全面重写游戏内配方类，大幅提升游戏性能。  
+  Completely rewrote in-game recipe classes, significantly improving performance.
 
 ## 新增 / Added
 - **电弧炉配方支持 / Arc Furnace Recipe Support**  
