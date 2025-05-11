@@ -75,11 +75,6 @@
 
 # [Version 0.1.3] - 2025.5.8
 
-## 改进 / Improved
-- **模式供应器体验优化 / Pattern Provider QoL Improvements**  
-  改进了模式供应器的使用体验，提供更便捷的操作方式。  
-  Improved Pattern Provider quality of life with more convenient operation methods.
-
 ## 新增 / Added
 - **矿脉枯竭标记功能 / Vein Depletion Marking Feature**  
   添加了将矿脉标记为枯竭的功能，便于玩家管理已开采的矿脉。  
