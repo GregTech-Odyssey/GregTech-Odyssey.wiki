@@ -16,10 +16,6 @@
   修复了粗钯粉处理过程中碳元素损失的问题。  
   Fixed carbon element loss during raw palladium processing.
 
-- **启动时实例更新失败 / Instance Update Failure at Launch**  
-  修复了游戏启动时有概率出现的实例更新失败问题。  
-  Fixed occasional instance update failures during game launch.
-
 - **符文祭坛制作问题 / Runic Altar Crafting Issue**  
   修复了材料、魔源充足情况下无法制作符文祭坛的bug。  
   Fixed a bug preventing crafting at the Runic Altar despite sufficient materials and mana.
