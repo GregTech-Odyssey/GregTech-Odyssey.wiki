@@ -6,7 +6,7 @@
 > **共有四个等级的身体改造，不经过对应改造无法在特定星球存活。此义体可增加移动速度、护甲值和部分血量。**  
 > **There are four levels of body modifications required for space exploration. Without appropriate modifications, survival on certain planets is impossible. These implants increase movement speed, armor value, and partially boost health.**
 > 
-> **GTM流体系统全面升级 / GTM fluid system completely upgraded**  
+> **流体系统全面升级 / Fluid system completely upgraded**  
 > **将GTM的FluidIngredient全部改为GTOCore的FastFluidIngredient实现，支持Long级数量，性能更好，且支持更大数量级。**  
 > **All GTM FluidIngredient have been replaced with GTOCore FastFluidIngredient implementations, supporting Long-type quantities for better performance and handling larger scale operations.**
 
