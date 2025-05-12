@@ -15,10 +15,6 @@
   修复了高级终端在无舱室模式下会错误放置某些舱室的问题。  
   Fixed Advanced Terminal incorrectly placing certain chambers when in no-chamber mode.
 
-- **灰烬产生效率调整 / Ash Production Adjustment**  
-  修复了高级仓仍然产生灰烬的问题。普通灰烬的产生效率现在是原来的1/2。  
-  Fixed advanced containers still producing ash. Normal ash production efficiency is now 1/2 of the original.
-
 ## 新增 / Added
 - **粘液球配方 / Slimeball Recipe**  
   增加了粘液球的合成配方。  
@@ -28,7 +24,11 @@
   超级缸现可用作流体容器，直接左键放入、右键取出流体。  
   Super Tanks can now be used as fluid containers. Left-click to insert fluids, right-click to extract.
 
+- **太空探索身体改造系统 / Space Exploration Body Modification System**  
+  添加了太空探索相关物品：内脏编辑系统(VISCERAL EDITOR)，用于完成不同等级的身体改造，以适应不同星球环境。  
+  Added space exploration related item: VISCERAL EDITOR, a crucial component for performing different tiers of body modifications to adapt to various planetary environments.
+
 ## 调整 / Tweaks
 - **灰烬系统优化 / Ash System Optimization**  
-  简化了灰烬系统。如果想彻底关闭灰烬产生，现可通过开启简单模式实现。  
-  Simplified the ash system. To completely disable ash production, you can now enable simple mode.
+  消声仓机制已改进：简单模式下不产出灰烬，普通模式下产出概率降低一半，UHV及以上级别的仓不会产出灰烬。机器每运行4秒进行一次概率计算。  
+  Muffler hatch mechanics improved: no ash production in simple mode, halved production probability in normal mode, and UHV+ tier hatches produce no ash. Probability calculation occurs every 4 seconds of machine operation.
