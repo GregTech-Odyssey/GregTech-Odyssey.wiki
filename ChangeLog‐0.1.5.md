@@ -5,6 +5,10 @@
 > **太空探索需要身体改造 / Space exploration requires body modifications**  
 > **共有四个等级的身体改造，不经过对应改造无法在特定星球存活。此义体可增加移动速度、护甲值和部分血量。**  
 > **There are four levels of body modifications required for space exploration. Without appropriate modifications, survival on certain planets is impossible. These implants increase movement speed, armor value, and partially boost health.**
+> 
+> **GTM流体系统全面升级 / GTM fluid system completely upgraded**  
+> **将GTM的FluidIngredient成分全部改为GTOCore的实现，支持Long级数量，性能更好，且支持更大数量级。**  
+> **All GTM FluidIngredient components have been replaced with GTOCore implementations, supporting Long-type quantities for better performance and handling larger scale operations.**
 
 ## 修复 / Fixed
 - **蒸汽熔炉运行问题 / Steam Furnace Operation Issue**  
@@ -32,3 +36,8 @@
 - **灰烬系统优化 / Ash System Optimization**  
   消声仓机制已改进：简单模式下不产出灰烬，普通模式下产出概率降低一半，UHV及以上级别的仓不会产出灰烬。机器每运行4秒进行一次概率计算。  
   Muffler hatch mechanics improved: no ash production in simple mode, halved production probability in normal mode, and UHV+ tier hatches produce no ash. Probability calculation occurs every 4 seconds of machine operation.
+
+## 性能优化 / Performance Improvements
+- **流体成分系统重大升级 / Major Fluid Ingredient System Upgrade**  
+  将GTM的FluidIngredient成分全部改为GTOCore的实现，支持Long级数量，性能更好，且支持更大数量级的流体处理。  
+  Replaced all GTM FluidIngredient components with GTOCore implementations, supporting Long-type quantities for better performance and higher-scale fluid handling capabilities.
