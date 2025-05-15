@@ -47,4 +47,4 @@
   The visceral editor can now be used to install various body enhancement components, including spine supports and tiered organ systems.
 
 ![bb7c335676ec120b8014174bc7ad8d10](https://github.com/user-attachments/assets/8266be3e-c37f-4b60-9195-82c55e8273bd)
-More comming
+More is comming
