@@ -28,7 +28,7 @@
   修复不能传送到地狱的问题。  
   Fixed an issue preventing teleportation to the Nether.
 
-- **材质错误 / Texture Errors**  
+- **材质错误 / Texture Errors**   
   修复了改良超导线圈CTM材质错误。  
   Fixed CTM texture errors for improved superconducting coils.
 
@@ -37,7 +37,14 @@
   降低了魔法内容的造价，修改了部分魔改内容配方，使其更加平衡。  
   Reduced the cost of magical content and adjusted some modified magical recipes for better balance.
 
+- **身体强化系统调整 / Body Enhancement System Adjustments**  
+  全套的Tier 1-Tier 4身体器官现可添加由低至高的血量、护甲和移动速度加成。  
+  Complete sets of Tier 1-4 body organs now provide increasing bonuses to health, armor and movement speed.
+
 ## 其他 / Others
 - **内脏编辑器使用指南 / Visceral Editor Usage Guide**  
-  内脏编辑器(visceral_editor_wood/visceral_editor)现可用于安装各种身体强化组件，包括脊柱支架。  
-  The visceral editor can now be used to install various body enhancement components, including spine supports.
+  内脏编辑器(visceral_editor_wood/visceral_editor)现可用于安装各种身体强化组件，包括脊柱支架和各级器官系统。  
+  The visceral editor can now be used to install various body enhancement components, including spine supports and tiered organ systems.
+
+![bb7c335676ec120b8014174bc7ad8d10](https://github.com/user-attachments/assets/8266be3e-c37f-4b60-9195-82c55e8273bd)
+More comming
