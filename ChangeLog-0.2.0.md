@@ -24,6 +24,10 @@
   优化了AE大量物品插入和取出的性能，提高至少五倍的处理速度。  
   Optimized the performance of mass item insertion and extraction in AE systems, achieving at least a 5x speed improvement.
 
+- **配方搜索优化 / Recipe Search Optimization**  
+  使用非异步recipe搜索以减少多机器适配和维护的工作量。经过优化的非异步搜索保证了更好的稳定性，同时性能仍堪比异步recipe搜索，可以看最下方的配图。
+  Implemented optimized synchronous recipe search to reduce adaptation and maintenance work across multiple machines. The optimized synchronous search ensures better stability while maintaining performance comparable to asynchronous recipe search.You can see the accompanying picture at the bottom
+
 ## 新增 / Added
 - **魔法大机器配方 / Magic Machine Recipes**  
   补充了魔法大型机器的配方。  
@@ -38,3 +42,11 @@
 - **多方块结构方向 / Multiblock Structure Directions**  
   调整了部分多方块结构可摆放的方向，使其更符合逻辑。这可能导致部分已建造的结构失效。  
   Adjusted the placement directions of some multiblock structures to be more logical. This may cause some existing structures to stop working.
+
+![image](https://github.com/user-attachments/assets/c68c21cc-25c9-44fc-8ab4-afddd56b0381)
+![image](https://github.com/user-attachments/assets/8e654dc1-1ed5-4fc6-99ab-c5df2074184c)
+![image](https://github.com/user-attachments/assets/2b7a8d62-e768-47eb-a6a0-cb8c3241d6b5)
+![image](https://github.com/user-attachments/assets/d01b3960-6cda-4234-aebb-36b03e4acdbf)
+
+
+
