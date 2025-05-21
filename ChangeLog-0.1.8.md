@@ -1,4 +1,4 @@
-# [Version 0.2.0] - 2025.5.15
+# [Version 0.1.8] - 2025.5.15
 
 > **⚠️ 重要提示 / Important Notice:**
 > 
