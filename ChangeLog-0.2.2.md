@@ -1,5 +1,14 @@
 # [Version 0.2.2] - 2025.6.7
 
+## 重要提示 / Important Notice
+**⚠️ 彻底删除了Mega存储 / Mega Storage Completely Removed ⚠️**  
+请使用多方块结构Me Storage来代替Mega存储，这个多方块经过我们的优化，插入和取出性能都使用我们的优化数组，且支持真正的无限大，而不是Long就是上限。  
+Please use the multiblock Me Storage structure to replace Mega Storage. This multiblock has been optimized with our enhanced arrays for insertion and extraction performance, and supports truly unlimited capacity instead of being limited by Long values.
+![image](https://github.com/user-attachments/assets/e2354be2-06b1-4f03-9a1c-54299c45038f)
+![image](https://github.com/user-attachments/assets/cc0385f7-8c1c-4100-8717-d315fe849a7d)
+![image](https://github.com/user-attachments/assets/520a9c23-c061-4749-8b72-c8342d0b306b)
+![image](https://github.com/user-attachments/assets/2199936a-b447-4ab7-a486-c4e22399ff3f)
+
 ## 修复 / Fixed
 - **样板总成扫描 / Pattern Provider Scanning**  
   修复了样板总成有时无法正常扫描配方的问题。  
