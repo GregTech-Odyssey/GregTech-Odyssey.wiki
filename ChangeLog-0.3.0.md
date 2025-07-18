@@ -7,8 +7,8 @@
 
 ## 新增 / Added
 - **扩展样板总成Ultra / Extended Pattern Assembly Ultra**  
-  新增Ultra级别的扩展样板总成，拥有324个槽位，大幅提升自动化处理能力。  
-  Added Ultra-level Extended Pattern Assembly with 324 slots, significantly improving automation processing capacity.
+  新增Ultra级别的扩展样板总成，拥有324个槽位
+  Added Ultra Extended Pattern Hatch with 324 pattern slots, significantly improving automation processing capacity.
 
 - **独立样板UI系统 / Independent Pattern UI System**  
   所有样板总成的每个样板现在都有独立UI界面，可通过中键点击为每个样板单独设置：
