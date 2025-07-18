@@ -17,3 +17,4 @@
   - [0.2.4](ChangeLog-0.2.4)
   - [0.2.5](ChangeLog-0.2.5)
   - [0.2.8](ChangeLog-0.2.8)
+  - [0.3.0](ChangeLog-0.3.0)
