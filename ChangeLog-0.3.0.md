@@ -17,7 +17,7 @@
   - 输入流体管理
   - 催化剂配置等
   
-  All pattern assemblies now have independent UI for each pattern, accessible via middle-click to individually configure:
+  All Me pattern Hatch now have independent UI for each pattern, accessible via middle-click to individually configure:
   - Input slot configuration
   - Input circuit settings
   - Input fluid management  
