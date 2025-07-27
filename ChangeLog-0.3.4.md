@@ -9,6 +9,16 @@
 **部分配方受到影响：日耀百合、太阳花装饰、木框架等，请注意调整相关生产线。**  
 **Some recipes are affected: Daybloom, Sunflower Decoration, Wood Frame, etc. Please adjust related production lines accordingly.**
 
+⚠️ **多方块结构调整 / Multiblock Structure Adjustments**  
+**部分多方块结构进行了重新设计和微调，请检查并重新搭建以下结构：**
+- **特大涡轮结构微调** - 部分组件位置和配置有所调整
+- **巨形结构重新设计** - 多个巨形多方块结构的搭建方式已更新
+- **超净间结构优化** - 维护仓识别逻辑改进，可能需要重新配置
+**Some multiblock structures have been redesigned and fine-tuned. Please check and rebuild the following structures:**
+- **Mega Turbine Structure Fine-tuning** - Some component positions and configurations adjusted
+- **Mega MultiBlock Structure Redesign** - Multiple Mega MultiBlock structures' building methods updated  
+- **Cleanroom Structure Optimization** - Maintenance hatch recognition logic improved, may need reconfiguration
+
 ## 新增 / Added
 - **监控器系列套件 / Monitor Series Kit**  
   新增强大的监控器系列，支持：
