@@ -3,10 +3,10 @@
 ## 🚨 非常重要更新提示 / CRITICAL UPDATE NOTICE 🚨
 ⚠️ **强制升级路径要求 / MANDATORY UPGRADE PATH REQUIRED**  
 **⚠️⚠️⚠️ 非常强烈要求你必须先更新到0.3.1版本，加载完存档后再升级到0.3.4或更高版本！**  
-**由于管道系统已完全重写，直接升级可能导致存档损坏或数据丢失！**
+**由于管道系统已完全重写，直接升级可能导致管道数据丢失！**
 
 **⚠️⚠️⚠️ It is STRONGLY REQUIRED that you must first update to version 0.3.1, load your save completely, then upgrade to 0.3.4 or higher versions!**  
-**Due to the complete rewrite of the pipeline system, direct upgrading may cause save corruption or data loss!**
+**Due to the complete rewrite of the pipeline system, direct upgrading may cause save pipeline data loss!**
 
 ## 重要更新 / Important Updates
 ⚠️ **管道系统重大变更 / Pipeline System Major Changes**  
