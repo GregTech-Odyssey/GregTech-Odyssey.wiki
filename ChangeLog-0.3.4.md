@@ -33,8 +33,8 @@
   新增大容量存储解决方案，可与原始人AE终端完美配合使用。  
   Added large-capacity storage solution that works perfectly with Primitive AE Terminal.
 
-## (GTO Edition) 优化 / Optimizations
-- **GTM模块化结构重构 / GTM Modular Structure Refactoring**  
+## 优化 / Optimizations
+- **GTM模块化结构重构 (GTO Edition) / GTM Modular Structure Refactoring**  
   采用更先进的模块化设计，提升代码可维护性和扩展性。  
   Adopted more advanced modular design, improving code maintainability and extensibility.
 
