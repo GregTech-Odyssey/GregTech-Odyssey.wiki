@@ -3,8 +3,8 @@
 ## 🌟 重大更新亮点 / Major Update Highlights 🌟
 
 ### 🔥 AE系统革命性升级 / Revolutionary AE System Upgrade
-**全新AE多方块CPU重磅上线！告别传统1M+合成存储器限制！**  
-**Brand new AE Multiblock CPU debuts! Say goodbye to traditional 1M+ crafting storage limitations!**
+**全新AE多方块CPU重磅上线！告别传统1M+合成存储器限制！AE多方块CPU自动分裂功能 - 支持无限任务处理数量**  
+**Brand new AE Multiblock CPU debuts! Say goodbye to traditional 1M+ crafting storage limitations!AE Multiblock CPU Auto-Splitting Feature - Supports unlimited task processing capacity**
 
 ### 📡 无线网络新纪元 / New Era of Wireless Networks  
 **AE无线连接技术全面普及，一对多连接让自动化更简单！**  
