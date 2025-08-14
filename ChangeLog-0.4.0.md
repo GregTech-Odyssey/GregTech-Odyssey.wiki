@@ -43,7 +43,7 @@
 - Revolutionary terminal integration solution combining regular terminal, pattern terminal, and encoding terminal functions into one device.
 - Built-in intelligent batch encoding system with automatic renaming support for duplicate items in encoding patterns.
 
-<img width="3187" height="1622" alt="image" src="https://github.com/user-attachments/assets/57ea764b-39a0-40db-98fa-fdc1448f7629" />
+<img width="788" height="525" alt="image" src="https://github.com/user-attachments/assets/801a07b2-da53-4679-aa11-dcf8e07f071c" />
 
 ### 修复 / Fixed
 
