@@ -20,3 +20,5 @@
   - [0.3.0](ChangeLog-0.3.0)
   - [0.3.4](ChangeLog-0.3.4)
   - [0.3.7](ChangeLog-0.3.7)
+  - [0.4.0](ChangeLog-0.4.0)
+  - [0.4.3](ChangeLog-0.4.3)
