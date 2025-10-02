@@ -10,7 +10,7 @@
  - 如果自增是非模糊输入，则是批量计算
 ### 处理样板
  - 对于同一个输出的多个样板，会平均分配需求给他们，暂时不做模拟（与更新前行为一致）
- - 样板支持催化剂输入，即3A+B->C+B，B会根据可设置的算子并行数只能提出需求
+ - 样板支持催化剂输入，即3A+B->C+B，B会根据可设置的算子并行数智能提出需求
  - 算子并行数可设置，但目前没写UI，默认为1（最小为1）
  - 支持增殖配方，例如1A->3A，会根据并行数智能计算初始需求，并且生产型样板会被系统优先保供
 
@@ -28,6 +28,6 @@
  - If auto-increment is not fuzzy input, it will perform batch calculation
 ### Template Processing
  - For multiple templates of the same output, the demand will be evenly distributed among them, and simulation will not be performed for the time being (consistent with behavior before the update)
-- The template supports catalyst input, i.e., 3A+B->C+B, where B can only request based on the set operator parallelism
+- The template supports catalyst input, i.e., 3A+B->C+B, where B can smart request based on the set operator parallelism
 - Operator parallelism is configurable, but the UI hasn't been implemented yet; the default is 1 (minimum is 1)
 - Supports breeding recipes, such as 1A->3A, which intelligently calculates the initial demand based on parallelism, and production-type templates will be prioritized by the system for supply
