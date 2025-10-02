@@ -5,7 +5,6 @@
  - 及时报告BUG
 ### 模糊合成样板
  - 支持模糊输入，而不是只使用一个库存最多的输入
- - 支持Remainkey计算，但是目前推送不支持，也不会支持
  - 支持自增（如果是模糊输入，会使用循环计算，最大循环一万次）
  - 如果自增是非模糊输入，则是批量计算
 ### 处理样板
@@ -23,7 +22,6 @@
 - Report BUGs promptly
 ### Fuzzy synthesis template
 - Supports fuzzy input instead of just using the most frequent input
-- Supports Remainkey calculation, but currently push does not support it, nor will it be supported
 - Supports auto-increment (if it's fuzzy input, it will use iterative calculation, with a maximum of 10,000 iterations)
  - If auto-increment is not fuzzy input, it will perform batch calculation
 ### Template Processing
