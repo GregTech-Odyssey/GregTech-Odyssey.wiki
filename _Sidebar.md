@@ -23,5 +23,4 @@
   - [0.4.0](ChangeLog-0.4.0)
   - [0.4.3](ChangeLog-0.4.3)
   - [0.4.7](ChangeLog-0.4.7)
-  - [0.4.8](gtocore-0.4.8)
   - [0.5.0](ChangeLog-0.5.0)
