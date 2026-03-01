@@ -1,3 +1,9 @@
+# Official Website
+
+Official Website & Wiki: https://gtodyssey.com/
+
+**Please visit our official website. The GitHub wiki is semi-deprecated and may contain outdated information.**
+
 # 客户端游玩指南 / Client Gameplay Guide
 
 ### 游戏启动器 / Game Launcher
