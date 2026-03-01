@@ -1,6 +1,8 @@
-# Official Website
+# 官方网站 / Official Website
 
 Official Website & Wiki: https://gtodyssey.com/
+
+**请访问我们的官方网站。GitHub Wiki页面已半弃用，其中可能包含一些过时的信息。**
 
 **Please visit our official website. The GitHub wiki is semi-deprecated and may contain outdated information.**
 
